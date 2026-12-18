@@ -1,0 +1,20 @@
+{
+  "name": "mlperf_logging",
+  "package": "mlperf-logging",
+  "version": "1.0.0",
+  "title": "مكتبة mlperf_logging للغة APL",
+  "description": "مكتبة mlperf_logging للغة APL. كلمات عربية للغة APL تلف حزمة mlperf_logging.",
+  "entry": "mlperf_logging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mlperf-logging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mlperf_logging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mlperf_logging"
+}
