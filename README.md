@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة mlperf_logging للغة APL
 
 مكتبة mlperf_logging للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mlperf_logging`.
